@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-export const BASE_SITE_URL = 'https://redecanais.by';
+export const BASE_SITE_URL = 'https://redecanais.ga';
 
 export interface CatalogEntry {
   title: string;
